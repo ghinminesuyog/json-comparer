@@ -1,0 +1,14 @@
+:host{
+    .fx-column{
+        flex :1;
+    }
+    .is-extra{
+        color: orange;
+    } .is-equal{
+        color: gray;
+    } .is-unequal{
+        color: black;
+    } .is-missing{
+        color: red;
+    }
+}

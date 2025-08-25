@@ -1,0 +1,22 @@
+{
+    "Title": "अपने jsons की तुलना करें",
+    "Upload_File": "एक फ़ाइल चुनें",
+    "Invalid_JSON": "अमान्य JSON",
+    "Compare": "Jsons की तुलना करें",
+    "Upload_Error": "अपलोड करने में त्रुटि। ",
+    "Close": "बंद करना",
+    "Equal_Values": "मान समान हैं",
+    "Unequal_Values": "मान समान नहीं हैं",
+    "Missing_Key": "कुंजी में गायब है ",
+    "First_JSON": "पहला JSON",
+    "Second_JSON": "दूसरा JSON",
+    "Choose_Language": "एक भाषा चुनें",
+    "en": "English",
+    "de": "Deutsch",
+    "it": "Italiano",
+    "fr": "Français",
+    "es": "Español",
+    "ja": "日本語",
+    "hi": "हिंदी",
+    "uk": "Український"
+}

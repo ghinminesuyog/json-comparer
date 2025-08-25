@@ -1,0 +1,68 @@
+<h1 mat-dialog-title>
+</h1>
+<!-- <mat-dialog-content>
+    <div class="fx-row">
+        <div class="fx-column">
+            @for (differenceObject of jsonKeyDifferences.differenceObjectFor1; track $index) {
+            <ng-container *ngTemplateOutlet="differenceObjectTemplate; context: {$implicit: differenceObject}">
+            </ng-container>
+            }
+        </div>
+        <div>
+        </div>
+        <div class="fx-column">
+            @for (differenceObject of jsonKeyDifferences.differenceObjectFor2; track $index) {
+            <ng-container *ngTemplateOutlet="differenceObjectTemplate; context: {$implicit: differenceObject}">
+            </ng-container>
+            }
+        </div>
+    </div>
+</mat-dialog-content> -->
+
+<mat-dialog-content>
+    <table>
+
+        @for (differenceObject of jsonKeyDifferences.differenceObjectFor1 | keyvalue; track $index) {
+        <tr>
+            <td>
+                <ng-container *ngTemplateOutlet="differenceObjectTemplate; 
+                context: {key: differenceObject.key,value:differenceObject.value}">
+                </ng-container>
+            </td>
+            <td class="center-align-text">
+                <p>
+                    @if (differenceObject.value === DifferenceType.Equal) {
+                    {{'Equal_Values'|translate}}
+                    } @else if(differenceObject.value === DifferenceType.Unequal){
+                    {{'Unequal_Values'|translate}}
+                    } @else if(differenceObject.value === DifferenceType.Missing){
+                    {{'Missing_Key'|translate }}{{ 'First_JSON'|translate}}
+                    } @else if(differenceObject.value === DifferenceType.Extra){
+                    {{'Missing_Key'|translate }}{{ 'Second_JSON'|translate}}
+                    }
+                </p>
+            </td>
+            <td class="right-align-text">
+                <ng-container *ngTemplateOutlet="differenceObjectTemplate; 
+                    context: {
+                        key: differenceObject.key,
+                        value:jsonKeyDifferences.differenceObjectFor2[differenceObject.key]
+                        }">
+                </ng-container>
+            </td>
+
+        </tr>
+        }
+    </table>
+</mat-dialog-content>
+
+<mat-dialog-actions>
+    <button matButton mat-dialog-close>{{'Close' | translate}}</button>
+</mat-dialog-actions>
+
+<ng-template #differenceObjectTemplate let-key="key" let-value="value">
+    <p [class.is-extra]=" value === DifferenceType.Extra" [class.is-equal]=" value === DifferenceType.Equal"
+        [class.is-unequal]=" value === DifferenceType.Unequal" [class.is-missing]=" value === DifferenceType.Missing">
+        {{key}}
+    </p>
+</ng-template>

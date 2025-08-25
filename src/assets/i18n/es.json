@@ -1,0 +1,22 @@
+{
+    "Title": "Compara tus jsons",
+    "Upload_File": "Elija un archivo",
+    "Invalid_JSON": "JSON no válido",
+    "Compare": "Comparar Jsons",
+    "Upload_Error": "Error de carga de archivo. ",
+    "Close": "Cerca",
+    "Equal_Values": "Los valores son iguales",
+    "Unequal_Values": "Los valores no son iguales",
+    "Missing_Key": "Falta la clave en ",
+    "First_JSON": "1er JSON",
+    "Second_JSON": "2do JSON",
+    "Choose_Language": "Elija un idioma",
+    "en": "English",
+    "de": "Deutsch",
+    "it": "Italiano",
+    "fr": "Français",
+    "es": "Español",
+    "ja": "日本語",
+    "hi": "हिंदी",
+    "uk": "Український"
+}

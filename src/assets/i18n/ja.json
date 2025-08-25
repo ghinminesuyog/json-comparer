@@ -1,0 +1,22 @@
+{
+    "Title": "JSonsを比較してください",
+    "Upload_File": "ファイルを選択します",
+    "Invalid_JSON": "無効なJSON",
+    "Compare": "Jsonsを比較します",
+    "Upload_Error": "ファイルのアップロードエラー。",
+    "Close": "近い",
+    "Equal_Values": "値は等しい",
+    "Unequal_Values": "値は等しくありません",
+    "Missing_Key": "キーがありません ",
+    "First_JSON": "1st Json",
+    "Second_JSON": "2番目のJSON",
+    "Choose_Language": "言語を選択してください",
+    "en": "English",
+    "de": "Deutsch",
+    "it": "Italiano",
+    "fr": "Français",
+    "es": "Español",
+    "ja": "日本語",
+    "hi": "हिंदी",
+    "uk": "Український"
+}

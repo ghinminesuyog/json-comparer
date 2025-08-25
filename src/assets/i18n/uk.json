@@ -1,0 +1,22 @@
+{
+    "Title": "Порівняйте свої JSONS",
+    "Upload_File": "Виберіть файл",
+    "Invalid_JSON": "Недійсний JSON",
+    "Compare": "Порівняйте Jsons",
+    "Upload_Error": "Помилка завантаження файлу. ",
+    "Close": "Закривати",
+    "Equal_Values": "Значення рівні",
+    "Unequal_Values": "Значення не рівні",
+    "Missing_Key": "Ключ відсутній у ",
+    "First_JSON": "1 -й JSON",
+    "Second_JSON": "2 -й JSON",
+    "Choose_Language": "Виберіть мову",
+    "en": "English",
+    "de": "Deutsch",
+    "it": "Italiano",
+    "fr": "Français",
+    "es": "Español",
+    "ja": "日本語",
+    "hi": "हिंदी",
+    "uk": "Український"
+}
